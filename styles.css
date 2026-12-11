@@ -61,3 +61,5 @@ body.deck-open{overflow:hidden}
 @media(prefers-reduced-motion:reduce){.deck-viewer *{scroll-behavior:auto!important;transition:none!important}}
 
 @media(max-width:600px){.intro-video{overflow-x:clip}.intro-video .video-grid,.intro-video .video-grid>*{min-width:0;max-width:100%}}
+
+.video-player{width:100%;min-width:0;background:#deded6;box-shadow:0 18px 42px #27352a12}.profile-video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#deded6}.profile-video:focus-visible{outline:2px solid var(--rust);outline-offset:4px}

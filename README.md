@@ -14,7 +14,7 @@ The slide 7 SAR is explicitly illustrative and does not describe a real customer
 
 ## Video introduction
 
-The profile includes a coming-soon placeholder. After recording, add `assets/pooja-introduction.mp4` and replace the `.video-placeholder` block in `index.html` with a native `<video controls>` element using that file as its source.
+The introduction video is embedded with native playback controls, keyboard access, and the profile portrait as its poster image. The optimized web copy is `assets/Pooja_Video_CV_Background_web.mp4`. The supplied original source is too large for common Git upload limits; the optimized web copy is the version used for deployment.
 
 ## Notes
 
@@ -24,4 +24,3 @@ The profile includes a coming-soon placeholder. After recording, add `assets/poo
 
 
 The one-page career profile PDF is available at output/pdf/pooja-rajpurohit-profile.pdf and is linked from the Contact section.
-
